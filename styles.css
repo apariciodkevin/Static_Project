@@ -49,11 +49,11 @@ a {
 
 .main-photo { /* used to create soft border for the images*/
     -webkit-mask-image: 
-      linear-gradient(to bottom, transparent, black 10%, black 90%, transparent),
-      linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
+      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
     mask-image: 
-      linear-gradient(to bottom, transparent, black 10%, black 90%, transparent),
-      linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
+      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
     -webkit-mask-composite: destination-in;
     mask-composite: intersect;
 
