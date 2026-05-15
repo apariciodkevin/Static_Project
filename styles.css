@@ -11,7 +11,7 @@
 }
 
 body {
-    background-color: rgb(15, 15, 15);
+    background-color: rgb(5, 5, 5);
     font-family: 'monts', sans-serif;
 
 }
@@ -22,7 +22,6 @@ body {
     font-size: .80rem;
     font-weight: 550;
     align-items: center;
-    flex: start;
 }
 
 .navLinks {
@@ -43,30 +42,31 @@ a {
     margin-right: 2rem;
 }
 
-.home {
+.home, .section-2, .section-3 {
     position: relative;
 }
-
-.main-photo { /* used to create soft border for the images*/
-    -webkit-mask-image: 
-      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
-      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-    mask-image: 
-      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
-      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-    -webkit-mask-composite: destination-in;
-    mask-composite: intersect;
-
-    display: block;
-    height: 100vh;
-    width: 100vw;
-  }
 
   .home-text {
     position: absolute;
     z-index: 1;
     left: 3%;
     bottom: 31%;
+  }
+
+  .home-text2 {
+    z-index: 1;
+    right: 3%;
+    bottom: 31%;
+    position: absolute;
+    width: 35%;
+  }
+  
+  .home-text3 {
+    z-index: 1;
+    left: 3%;
+    bottom: 31%;
+    position: absolute;
+    width: 40%;
   }
 
   button {
@@ -90,6 +90,40 @@ a {
     padding-bottom: 1rem;
     font-size: 16px;
    }
+
+   .main-photo{ /* used to create soft border for the images*/
+    -webkit-mask-image: 
+      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
+      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    mask-image: 
+      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
+      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    -webkit-mask-composite: destination-in;
+    mask-composite: intersect;
+
+  
+  }
+
+  .main-photo, .main-2, .main-3 {
+    display: block;
+    height: 100vh;
+    width: 100vw;
+  }
+
+  .footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+
+  }
+
+  .footer-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+  }
+ 
 
 
 
