@@ -17,11 +17,14 @@ body {
 }
 
 .navbar {
+    position: absolute;
     display: flex;
     padding: 1.5rem 4rem;
     font-size: .80rem;
     font-weight: 550;
     align-items: center;
+    background-color: transparent;
+    z-index: 1;
 }
 
 .navLinks {
@@ -44,6 +47,13 @@ a {
 
 .home, .section-2, .section-3 {
     position: relative;
+}
+
+.section-3::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
 }
 
   .home-text {
@@ -92,14 +102,7 @@ a {
    }
 
    .main-photo{ /* used to create soft border for the images*/
-    -webkit-mask-image: 
-      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
-      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-    mask-image: 
-      linear-gradient(to bottom, transparent, black 8%, black 92%, transparent),
-      linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-    -webkit-mask-composite: destination-in;
-    mask-composite: intersect;
+    
 
   
   }
@@ -122,6 +125,7 @@ a {
     display: flex;
     list-style: none;
     gap: 2.5rem;
+    font-size: 12px;
   }
  
 
